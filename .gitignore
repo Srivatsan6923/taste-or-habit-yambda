@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+/data/
+results/recs/
+results/_cache/
+results/run_log.jsonl
